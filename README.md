@@ -8,9 +8,12 @@
 - 📊 I love using data to solve problems - Analytics, Machine Learing, Pipelines.
 - 🧬 I've previously worked as an AI intern at the South Australian immunoGENomics Cancer Institute (SAiGENCI) to combat antibiotic resistance.
 - Read about my AI internship experience [here](https://github.com/ishxn69/saigenci-internship). 
-- These are the recent AI/ML projects I've worked on 👇
+- 🧠 AI/ML projects I've worked on 👇
   - [Rangeland Detection using a Fusion Model and Multimodal Data - Ongoing](https://github.com/ishxn69/rangeland-photo-fusion-model).
   - [High Impact Anomalous Bushfire Detection in Victoria](https://github.com/ishxn69/outlier-bushfire-analysis).
+ 
+- 📊 Data Analytics & Engineering projects I've worked on 👇
+  - [PowerBI Film Investment Review Dashboard](https://github.com/ishxn69/film-investment-dashboard/tree/main).
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
