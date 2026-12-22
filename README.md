@@ -17,6 +17,9 @@
 - 📊 Data Analytics & Engineering projects I've worked on 👇
   - [PowerBI Film Investment Review Dashboard](https://github.com/ishxn69/film-investment-dashboard/tree/main).
 
+- 🛢️ SQL Queries I've written 👇
+  - [Stratascratch SQL Queries](https://github.com/ishxn69/SQL-Stratascratch)
+
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://twitter.com/ishxn69" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="ishxn69" height="30" width="40" /></a>
